@@ -1,25 +1,18 @@
 # One Word Monday
-
 [![make.fun bounty](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92)
 [![make.fun rank](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/QGYB/makefun-one-word-monday/rank.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92)
 [![make.fun reward](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/QGYB/makefun-one-word-monday/reward.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92)
 
-This One Word Monday entry writes **Rusty** to `entry.txt` as five UTF-8 bytes. It uses only the Node.js standard library.
+## The word
+
+**Undertow**
 
 ## Why this word works
 
-**Rusty** captures the fumbling first hour back in the Monday routine. It’s the feeling of needing a warm-up for things you do every week. There’s a little self-deprecating humor in the idea that two days off were enough to get rusty.
+Monday is the pull you feel beneath a calm surface: the weekend is still in sight, but something is already dragging you away from it.
 
-## Run it
-
-Run from the entry directory with Node.js 22.
-
-```sh
-node main.ts
-```
-
-The default output is `/output/entry.txt`. Set `MAKEFUN_OUTPUT_DIR` to write the file somewhere else.
-
-```sh
-MAKEFUN_OUTPUT_DIR=/tmp/one-word-verify node main.ts
-```
+- **It names a feeling, not the day.** An undertow is something you feel in your body: a tug at the ankles, a quiet loss of footing.
+- **It captures the dread.** The dread of Monday starts before Monday does. An undertow works the same way: by the time you notice it, you are already being carried out.
+- **It is invisible.** Nothing looks wrong from the shore. Monday looks like any other morning, and only the person in it feels the drag.
+- **It is not the obvious pick.** Words like "dread", "groggy" or "blah" say Monday is bad. "Undertow" says how it is bad: you are pulled back in against your will, with the weekend still in view.
+- **It sounds like the thing.** The word is low and heavy, and "under" lands first.
