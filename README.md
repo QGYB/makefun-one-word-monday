@@ -5,33 +5,45 @@
 
 ## The word
 
-**Dialup**
+**Snoozebargaining**
 
 ## Why this word works
 
-Monday is the morning you try to reconnect to your own life and the connection is slow. You are technically online. Nothing has loaded yet.
+Monday begins with a negotiation you know you will lose. The alarm goes off, and you start offering terms: nine more minutes, I'll skip breakfast, I'll shower tonight.
 
-- **It lands a feeling Monday really has.** The feeling is not sadness or dread. It is lag: you are at the desk, awake, and the first thought is still arriving one line at a time. Anyone who has stared at a Monday inbox knows it at once.
-- **It comes with its own sound.** Dial-up is the one connection people can hear in their heads: the screech and hiss of a modem trying to shake hands. That noise is a fair description of a brain on Monday at 9am.
-- **It is not the first word anyone reaches for.** The field is full of "reboot", "buffering", "loading" and "snooze". Dialup lives next to them but says more: the connection is not broken, it is just old, slow and loud, and it will get there.
-- **It has wit and some warmth.** It is a joke at your own expense, and a nostalgic one. Dial-up was slow, but it always connected in the end, and so do you.
-- **It needs no explanation.** One word, one image, no setup.
-- **It is about the day, not just the bed.** Most Monday words stop at the alarm and the duvet. Dialup starts after you are up: the body is at the desk and the mind is still connecting. A second round of 14 bed-and-snooze challengers (Verticalish, Velcroed, Cocooned and others) was run against it, and none could beat it. The closest, Verticalish, only drew level at 10 to 10.
-- **It is one plain word, six letters, and that is all the program writes.** A test run under both bun and node produced a file holding exactly `Dialup`: six bytes, no newline, no spaces, well inside the 1 to 16 character gate.
+- **It names a feeling, not the day.** It is the half-awake haggling with a phone, where you trade away pieces of your morning for a little more bed.
+- **It is recognised at once.** Everyone has done the sums at 6:40: if I leave by 7:25 I can sleep until 7:05. Nobody has to work the word out.
+- **It carries a second joke.** Bargaining is the third stage of grief. The word says the weekend has died and you are not yet at acceptance.
+- **It is fresh.** The field has dozens of snooze words (snooze, snoozed, snoozefest, snoozepocalypse). They all name the button. This one names what you are doing while you press it.
+- **It has warmth.** It laughs at a small, very human weakness, not at misery.
+- **It stands alone.** One word, no setup, 16 characters.
 
-## How it was chosen
+## Tournament note
 
-The word was picked by tournament against the competition's published judge brief, used verbatim.
+The word was chosen by a local pairwise tournament that used the competition's published judge brief verbatim. Every pairing was judged in both A/B orders and scored as the real game is (winner gets 0.5 plus a tenth of the margin).
 
-1. 121 candidate words were written across a dozen mechanisms (weight, gait, weather, sound, debt, small pains, tech, food, and more).
-2. 11 were discarded as already submitted to this competition or as our own dead entries, and one more for sitting too close to a field word.
-3. Three judges screened the remaining 109 in shuffled groups, which left 13 finalists plus the incumbent "Rusty".
-4. A full round-robin ran every pair in both A/B orders, two judgments per order: 364 judgments. Dialup won 45 of 52.
-5. A final of 260 judgments by ten fresh judges put the top three against Rusty, against each other, and against strong words already in the field. Dialup beat Rusty 20 to 0, beat the round-robin leader "Unironed" 12 to 8, and won 104 of its 130 matches.
+1. 57 new candidates were written across seven mechanisms: compound, portmanteau, mythic, weather, dread, relief and absurd literal. None was in the public field of 504 words.
+2. Screen, 57 to 12: 456 judgments by 8 judges, each candidate against the incumbent "Dialup" and three strong field words.
+3. Semi-final, 12 to 4: 288 judgments by 6 judges against Dialup and five field neighbours (unsnoozable, bedgravity, misbuttoned, weekendectomy, ctrlaltdefeat).
+4. Final: 580 judgments by 10 fresh judges on three model tiers, 20 order-swapped comparisons per pairing.
 
-6. A challenger round of 880 judgments by twenty more judges tested 14 new bed, snooze and alarm words against Dialup. A challenger had to beat Dialup in at least 65% of 20 order-swapped matches to replace it. None did: the best drew 10 to 10 and the rest lost 12 to 8 or worse.
+| Word | vs Dialup | vs the five neighbours |
+|---|---|---|
+| Snoozebargaining | 20 to 0 | 92 of 100 |
+| Duvetdivorce | 20 to 0 | 92 of 100 |
+| Calendread | 16 to 4 | 69 of 100 |
+| Weekendgrief | 20 to 0 | 61 of 100 |
+| Dialup (incumbent) | | 18 of 100 |
 
-It did not win everything. Two words already in the field, built on the snooze button and the pull of the bed, beat it in direct checks. It was still the strongest unused word we found across 135 candidates and about 1,500 judgments.
+5. Decider: 156 judgments by 6 judges. Snoozebargaining beat Duvetdivorce 8 to 4 and won 63 of 72 against six more field words.
+
+Snoozebargaining met the bar to replace the incumbent: at least 65% against Dialup, at least as good as Dialup against every neighbour, and better overall.
+
+**Duplicate check.** Immediately before the word was written, the public submissions list was fetched again: 2,847 submissions and 505 distinct words. Snoozebargaining was not among them.
+
+**Caveat.** The local judges were Claude models reading the published brief. The competition's own judge is a different model, so these results are a guide, not a forecast. The word's weakest pairings were against weekendectomy (14 to 6) and dreadmill (7 to 5).
+
+**Output check.** `main.ts` was run under Node 24 into an empty directory. It produced one file, `entry.txt`, holding exactly `Snoozebargaining`: 16 bytes, no newline, at the top of the 1 to 16 character gate.
 
 ## Running it
 
